@@ -1,0 +1,4 @@
+interface:
+  display_name: "新股网下询价与次新股风险卡"
+  short_description: "看次新股何时走强、机构是否上榜、同行是否同步，检验等待的代价"
+  default_prompt: "请用 $skill-ipo-inquiry-risk 查看最新已收盘交易日的新股询价和风险卡，列出次新股首次触发、榜单、方向热度和同票等待的效果。"

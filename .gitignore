@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.env
+.env*
+ipo_cache/
+ipo_out/
+audit/
+user.json
+.panda-env/
