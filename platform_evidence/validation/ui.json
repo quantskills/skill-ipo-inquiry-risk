@@ -1,0 +1,9 @@
+{
+  "browser": "Playwright Chromium, local loopback",
+  "verified_form": {"as_of": "2026-08-18", "symbol": "688825.SH", "model_called": false},
+  "reader": {"rows": 650, "initial_symbol": "688825.SH", "search": "301660", "selected_route": "u", "confirmation": "2026-11-10", "empty_search": 0, "mobile_width": 390, "document_width": 390, "page_errors": []},
+  "reports": [
+    ["daily",1220,11,true,true], ["u",1220,1,true,true], ["signal",1220,1,true,true], ["case",1220,1,true,true], ["verify",1240,12,true,true], ["daily",390,11,true,true]
+  ],
+  "fields": ["run", "document_width", "svg_count", "expanded_chart_left_labels_inside", "all_page_anchors_resolve"]
+}

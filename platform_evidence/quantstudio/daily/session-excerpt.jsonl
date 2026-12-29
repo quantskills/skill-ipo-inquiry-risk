@@ -1,0 +1,2 @@
+{"type":"session","version":0,"id":"e5d2dff3-5af8-4626-a352-b8121700f0f5","createdAt":1798571642811,"cwd":"<WORKSPACE>","delegationDepth":0,"agentPreset":"standard"}
+{"type":"quantskills/session-bound","seq":3,"time":1798571642889,"data":{"assetId":"skill-ipo-inquiry-risk","versionId":"skill-ipo-inquiry-risk@f9800edc79bd5a39a7cbc85187b5f80821d39b1b","commit":"f9800edc79bd5a39a7cbc85187b5f80821d39b1b","treeDigest":"sha256:8299e1c1f317b5a6cd705d87752c7a813dc18c27ebb0c7fb588aef10fb0dcf89"}}

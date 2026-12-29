@@ -1,0 +1,21 @@
+{
+  "missing": 0,
+  "extra": 0,
+  "fields": {},
+  "examples": [],
+  "missing_examples": [],
+  "extra_examples": [],
+  "matched": true,
+  "as_of": "20261229",
+  "input_sha256": "ce5879a6e2e323426a405037c3c2d22f6f3bb64963af7b9d44a558d54c813604",
+  "rated": 650,
+  "route_counts": {
+    "fixed10": 648,
+    "u": 413,
+    "either": 641,
+    "ma": 633
+  },
+  "events": 2335,
+  "net20_n": 2310,
+  "inst_unknown": 2
+}

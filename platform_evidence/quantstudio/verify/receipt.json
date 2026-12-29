@@ -1,0 +1,494 @@
+{
+  "scope": "Local QuantStudio web host, exact-version Skill session, QSH form renderer and native bash tool via IPC. No LLM, user-interface click, remote certification, trading or submission.",
+  "runtime": {
+    "application": "@quantskills/dsh-plugin",
+    "version": "0.1.36",
+    "node": "v22.22.1",
+    "dsh": "0.1.2-alpha.2",
+    "source_commit": "51ead510d526644a2ee2d686f765a7d60b94b10b",
+    "hashes": {
+      "lib/index.js": "f761c91419d0a89422a0004ef1a92929dd4d2d5e5c16758654d8b0467d1998c6",
+      "cordis.patch.yml": "b3fb931eba0f4f1165405fdf7ceb6abd005ebbf46a1134dc77a36a995738035d",
+      "packages/quantskills-host/lib/index.js": "18adbad66f574b78cfb2d2d968ba3f495cbaf6fe553998c7434722e04535d018",
+      "packages/quantskills-session/lib/index.js": "7f2b329bb8ac0c489c9ea43f895a5568fc2ccfecf697bdf1ba2a9d0562b91f3a",
+      "packages/ui-quantskills/lib/client.js": "6b0fddb0283850fc6aa622c042bf27fb5b5bc1e871945f36800ad0bff08f760e",
+      "host-bridge.mjs": "aed02cdb4fc855577516465cc888c583dec13432a823ed1918983570b404e989",
+      "verify-studio.mjs": "8727a5510f9fc5b26395e76335170e7b57f29835978349b0e462f5b3831ee48d"
+    }
+  },
+  "web": {
+    "status": 200,
+    "loopback": true,
+    "html": true,
+    "sha256": "573bf6b79875b966f3ff3036b1446a0ac6c71d4a85486492941a545d2f199c62",
+    "results": [
+      {
+        "file": "annual.csv",
+        "httpStatus": 200,
+        "sha256": "a03ef54d28113da1e0a420baaf2e60408217914999fc309c9d7f238271403540"
+      },
+      {
+        "file": "cards.csv",
+        "httpStatus": 200,
+        "sha256": "7b6a32440a6ded0d1f3420ab2f97984a669406090e5d06f2ffec51cfbc7a402a"
+      },
+      {
+        "file": "decisions.csv",
+        "httpStatus": 200,
+        "sha256": "ccfff0a076848a82fc1654901dd0421253b22ed5228dc7750ae115e9a3599510"
+      },
+      {
+        "file": "delayed.csv",
+        "httpStatus": 200,
+        "sha256": "0e0905f6b0ec4d5079125d6809cf4b9d8981acba59ae5aa5dbff1894bc12b3de"
+      },
+      {
+        "file": "events.csv",
+        "httpStatus": 200,
+        "sha256": "839664a54c6714b9fc9606766440bcb42b24053a362149bbcf5340f807140421"
+      },
+      {
+        "file": "groups.csv",
+        "httpStatus": 200,
+        "sha256": "1d37467c407b93f442bf8ed4e9b5b1aa2b2a8cc564075f827de5217719efbbb4"
+      },
+      {
+        "file": "ledger.csv",
+        "httpStatus": 200,
+        "sha256": "f9fdd1a51d0eb9adc4312efd57710e86e9ee78cb745f677e44be467c248b15e1"
+      },
+      {
+        "file": "meta.json",
+        "httpStatus": 200,
+        "sha256": "c94265d5df22501259b8d1abb9c4d59d04de521c18331251945558af3d6e95af"
+      },
+      {
+        "file": "orders.csv",
+        "httpStatus": 200,
+        "sha256": "f65ac267460ddd19f94743fef9657f95bed577d5403ba02fec1d5fa8ac555c61"
+      },
+      {
+        "file": "peers.csv",
+        "httpStatus": 200,
+        "sha256": "deb126a5cfc8b7dc8b4c82468cb0df1ba974ad823a5298a513870afcd3c17d44"
+      },
+      {
+        "file": "report.html",
+        "httpStatus": 200,
+        "sha256": "d0b2e20ba96069df34ca002c91ad068864fe715cb57da086481ada141cb5768c"
+      },
+      {
+        "file": "report.json",
+        "httpStatus": 200,
+        "sha256": "f5199f5436bddc92d10baf0cab3d4a0c553ebea057a39a5533788d4b81dbe850"
+      },
+      {
+        "file": "report.md",
+        "httpStatus": 200,
+        "sha256": "25d185abb6608d5e29957cf98de5384f8dc7169b63e72d3f7e92c942db9adf66"
+      },
+      {
+        "file": "rules.md",
+        "httpStatus": 200,
+        "sha256": "28b99536b10c07c22340c1425a2fba035a5999fa5174811dfa6f39ba67a06b11"
+      },
+      {
+        "file": "swing_accounts.csv",
+        "httpStatus": 200,
+        "sha256": "f23462f978497eeb564610e252520a53ab212013b469e7f91afb373a758a1fa8"
+      },
+      {
+        "file": "swing_common_exit.csv",
+        "httpStatus": 200,
+        "sha256": "d760a7f24f0c548c182394eba15329b51d7c8b4fc2e1ea63e79b25c97dadd705"
+      },
+      {
+        "file": "swing_early_heat.csv",
+        "httpStatus": 200,
+        "sha256": "b9c644bc0084ea51a5640089d17b50ee9502c219beae571915de7259b208dc90"
+      },
+      {
+        "file": "swing_events.csv",
+        "httpStatus": 200,
+        "sha256": "b843b3a4b2791f8a88b14e8945cbccfb7b34cdac2056792321aa396f678ca97a"
+      },
+      {
+        "file": "swing_groups.csv",
+        "httpStatus": 200,
+        "sha256": "8b865eeb0224e381e291689ceda50f7b94b3a6a20d347d19e0b079dfbfd2dc65"
+      },
+      {
+        "file": "swing_industry_by_year.csv",
+        "httpStatus": 200,
+        "sha256": "4d1f20f4ce5073f15978ac250c15573ddfaf70089ce4170c64801eb601804b53"
+      },
+      {
+        "file": "swing_ledger.csv",
+        "httpStatus": 200,
+        "sha256": "a95b7d9cf9a811558adf060db03482524603637de0569dcb7eebaef27587fea2"
+      },
+      {
+        "file": "swing_missed.csv",
+        "httpStatus": 200,
+        "sha256": "0e6ccda1353b24231aa008f966e76ce429409e1037fe92b6deb71c0b05236853"
+      },
+      {
+        "file": "swing_orders.csv",
+        "httpStatus": 200,
+        "sha256": "8e234b5c851b9ea78ee6c73c5d936d1116729b9b162591998d3ebf384a45586d"
+      },
+      {
+        "file": "swing_pairs.csv",
+        "httpStatus": 200,
+        "sha256": "aa2a6c1c001c2ce0f965043abd7d4d73c8bdc2496884635031ebf472482ee965"
+      },
+      {
+        "file": "swing_rules.md",
+        "httpStatus": 200,
+        "sha256": "b8585d02b7abe0cc836d3db21171d095690bc5cdcc110b7fd27543627cc003e8"
+      },
+      {
+        "file": "watch.csv",
+        "httpStatus": 200,
+        "sha256": "9d712680e36ba04b8c692a2d6bc6d67bcfa507dace30dca41c8b275317b2a5a6"
+      }
+    ]
+  },
+  "ok": true,
+  "started_at": "2026-12-29T19:12:10.485Z",
+  "finished_at": "2026-12-29T19:14:00.461Z",
+  "installed": {
+    "versionId": "skill-ipo-inquiry-risk@f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+    "assetId": "skill-ipo-inquiry-risk",
+    "kind": "skill",
+    "repository": "local-authoring:skill-ipo-inquiry-risk",
+    "commit": "f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+    "declaration": "SKILL.md",
+    "treeDigest": "sha256:8299e1c1f317b5a6cd705d87752c7a813dc18c27ebb0c7fb588aef10fb0dcf89",
+    "fileCount": 31,
+    "totalBytes": 249342,
+    "installedAt": 1798571531015,
+    "exposure": "skill-registry",
+    "origin": "local-authoring"
+  },
+  "session": {
+    "sessionId": "dab13255-e6f5-4601-869e-9ae557742079",
+    "binding": {
+      "assetId": "skill-ipo-inquiry-risk",
+      "versionId": "skill-ipo-inquiry-risk@f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+      "commit": "f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+      "treeDigest": "sha256:8299e1c1f317b5a6cd705d87752c7a813dc18c27ebb0c7fb588aef10fb0dcf89"
+    },
+    "agentPreset": "standard"
+  },
+  "bindingEvents": [
+    {
+      "type": "quantskills/session-bound",
+      "seq": 3,
+      "time": 1798571531139,
+      "data": {
+        "assetId": "skill-ipo-inquiry-risk",
+        "versionId": "skill-ipo-inquiry-risk@f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+        "commit": "f9800edc79bd5a39a7cbc85187b5f80821d39b1b",
+        "treeDigest": "sha256:8299e1c1f317b5a6cd705d87752c7a813dc18c27ebb0c7fb588aef10fb0dcf89"
+      }
+    }
+  ],
+  "prompt": {
+    "values": {
+      "mode": "verify",
+      "as_of": "2026-12-29",
+      "python": "<PYTHON>",
+      "cache": "<CACHE>",
+      "out": "<OUT>"
+    },
+    "rendered": "请在本次会话绑定的 Skill 目录中定位 scripts/run.py。使用 <PYTHON> 运行，参数 --mode verify --cache <CACHE> --out <OUT>。追加 --as-of 2026-12-29。工作区解析缓存和输出，各值按单个参数传入。阅读实际输出位置的 report.json、report.md 并在工作台展示 report.html。先报数据日、当日新股和次新股首次触发数。读 swing.watch，说明均线或 U 形是否首次确认、机构买方、行业和概念、同类记录及是否只能等。首日评级只约束上市次日，既往窗口不补追。查个股须报首次确认日。给出当时已到期的同档样本数、胜率及均值。检验时先报 swing.primary 的同股净差与区间、净均值、平均仓位和组合回撤，说明是否通过。再并列全选、首日过滤和 A 档的样本外结果、仓位差与错过上涨。不得把 A 档作为实盘买入指令，不下单。",
+    "status": "ready",
+    "versionId": "skill-ipo-inquiry-risk@f9800edc79bd5a39a7cbc85187b5f80821d39b1b"
+  },
+  "script_hash": "902145b295ec97ddb96ec9ac1411627ef75018ee3960ea73ca9bc62a5acfdd60",
+  "execution": {
+    "callId": "167ed7cc-1261-4fe2-a558-20ee11960c34",
+    "tool": "bash",
+    "argv": [
+      "<PYTHON>",
+      "<DSH_HOME>/quantskills/authored/skill-ipo-inquiry-risk/f9800edc79bd5a39a7cbc85187b5f80821d39b1b/source/scripts/run.py",
+      "--mode",
+      "verify",
+      "--as-of",
+      "2026-12-29",
+      "--cache",
+      "<CACHE>",
+      "--out",
+      "<OUT>"
+    ],
+    "dispatched_at": "2026-12-29T19:12:11.159Z",
+    "finished_at": "2026-12-29T19:14:00.461Z",
+    "observations": [
+      {
+        "phase": "tools/pre-execute",
+        "at": "2026-12-29T19:12:11.160Z",
+        "callId": "167ed7cc-1261-4fe2-a558-20ee11960c34",
+        "sessionId": "dab13255-e6f5-4601-869e-9ae557742079",
+        "tool": "bash"
+      },
+      {
+        "phase": "tools/post-execute",
+        "at": "2026-12-29T19:14:00.460Z",
+        "callId": "167ed7cc-1261-4fe2-a558-20ee11960c34",
+        "sessionId": "dab13255-e6f5-4601-869e-9ae557742079",
+        "tool": "bash",
+        "isError": false
+      }
+    ],
+    "isError": false,
+    "kind": "foreground",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "aborted": false,
+    "timeoutMs": 1500000,
+    "sandbox": {
+      "mode": "workspace-write",
+      "denied": false,
+      "enforcement": "full"
+    },
+    "stdout": {
+      "bytes": 687,
+      "sha256": "748e4542361d30e2825412c6dbe1f5c80a52cda2ea69a43295fbd5cd0b51cb2f",
+      "truncated": false
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    }
+  },
+  "previews": [
+    {
+      "path": "v20verify/annual.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 355
+    },
+    {
+      "path": "v20verify/cards.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 351492
+    },
+    {
+      "path": "v20verify/decisions.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 551
+    },
+    {
+      "path": "v20verify/delayed.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 876
+    },
+    {
+      "path": "v20verify/events.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 294736
+    },
+    {
+      "path": "v20verify/groups.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 102594
+    },
+    {
+      "path": "v20verify/ledger.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 249584
+    },
+    {
+      "path": "v20verify/meta.json",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 137368
+    },
+    {
+      "path": "v20verify/orders.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 66021
+    },
+    {
+      "path": "v20verify/peers.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 923
+    },
+    {
+      "path": "v20verify/report.html",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 114066
+    },
+    {
+      "path": "v20verify/report.json",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 150914
+    },
+    {
+      "path": "v20verify/report.md",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 12885
+    },
+    {
+      "path": "v20verify/rules.md",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 2517
+    },
+    {
+      "path": "v20verify/swing_accounts.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 1627
+    },
+    {
+      "path": "v20verify/swing_common_exit.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 15454
+    },
+    {
+      "path": "v20verify/swing_early_heat.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 10166
+    },
+    {
+      "path": "v20verify/swing_events.csv",
+      "status": "ready",
+      "kind": "resource",
+      "bytes": 2436548
+    },
+    {
+      "path": "v20verify/swing_groups.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 54515
+    },
+    {
+      "path": "v20verify/swing_industry_by_year.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 1766
+    },
+    {
+      "path": "v20verify/swing_ledger.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 860566
+    },
+    {
+      "path": "v20verify/swing_missed.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 1459
+    },
+    {
+      "path": "v20verify/swing_orders.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 316140
+    },
+    {
+      "path": "v20verify/swing_pairs.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 102683
+    },
+    {
+      "path": "v20verify/swing_rules.md",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 4265
+    },
+    {
+      "path": "v20verify/watch.csv",
+      "status": "ready",
+      "kind": "text",
+      "bytes": 5727
+    }
+  ],
+  "stored": {
+    "provider": "sessionPersistence.readRaw",
+    "rows": 5,
+    "sha256": "06089e2fa923b475d2e21682983b1ebed8e727fa88d5658e3cfa3ed15418b762",
+    "bytes": 823,
+    "excerpt_sha256": "1ee30926343aaf957a3299f52267adcaa4ed4844f5813efdc8d5369dce7df8d8"
+  },
+  "source_sha256": {
+    ".gitignore": "1b3f9af0c3ba4124b939e02b9ba545e3f60f755bb6086de6d03119d1f5823687",
+    "LICENSE": "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052",
+    "README.en.md": "0d5f0909be7eaf76e6e5c45be56f2ab6d0be29881d4bd434d590bcbfee0f078f",
+    "README.md": "c4c18cc414b5b04eb28af397c92e5a3980b722d55d5883428213b5c6fc9481a4",
+    "SKILL.md": "c8506515e5c02ff9af8a54fd08deb874ed01121a4071c9efaa828448d0b89d55",
+    "agents/cursor-rule.mdc": "9677987c203688d204c1e1d85b5f255a95ecb2f19a56858705fb9cfcee52fea0",
+    "agents/openai.yaml": "a4bc4eed76e48f622848c3ec9f666a35bd824694e2f6d4643b9c891c795ed43f",
+    "agents/portable-loader.md": "e5ac2bbde84e50b5555185412a8b57e6dfbd537f87d23359d6dcf6b158b4f5a1",
+    "references/diagnostics.md": "ae86a77d434a12ebf2601935a34c0914533b3f51c6ee8d77299504153ea2697a",
+    "references/freeze.md": "a541e480ea75048c5687959d025fa651ea272ff855b7262e2b9a1415cb272085",
+    "references/rules.md": "28b99536b10c07c22340c1425a2fba035a5999fa5174811dfa6f39ba67a06b11",
+    "references/source_boundary.md": "8cd52629db2357d639d53baa768db8ce5604ad8a5fbafbec01538e6bf9cbef97",
+    "references/swing_freeze.md": "b8585d02b7abe0cc836d3db21171d095690bc5cdcc110b7fd27543627cc003e8",
+    "requirements.txt": "0e19c5b9a5dcba89e043fbc6065e6fb787a1f0bd7cfaf401ad9ef8f121008233",
+    "scripts/context_data.py": "c6e41d16729332f00e670761fb11156f9abac04a2ab42a11c9bfbf0f58adaf36",
+    "scripts/domestic.py": "7c9445c94c6b6e8cab11d0d9a6d11c913a95598857411e48f013009b168cd625",
+    "scripts/portfolio.py": "8289a3d8ec68cc0678fdce420c7cbce5a9a0b22c33db37a7cb3a62c164b6239c",
+    "scripts/ratings.py": "e4b60466dd6541058333e379ae53f08e2b1c40af37dafb55a2a1482ed52b60b4",
+    "scripts/report.css": "4ef611d6f6098815486c2f42c62d9088d47b83a3b8f2b7848c25849359c48c31",
+    "scripts/reporting.py": "126c5d1a20dd5b6c1fcdff7a73dfd4cf256cd767574925150dfe1f791fada291",
+    "scripts/run.py": "902145b295ec97ddb96ec9ac1411627ef75018ee3960ea73ca9bc62a5acfdd60",
+    "scripts/study.py": "55efba68366b795e2a2d9489c836b3c8af94b71aff53b86b5c965d6f3b2af891",
+    "scripts/swing.py": "5e9f93c7e363009db3fdf5d56af76519a1bc2892ce089af37ad48e7d1654c32d",
+    "scripts/swing_book.py": "03f9fcb2e89b2d62f58c126e7bb6683f295e118e09918c2b8be3b40d9264fca2",
+    "scripts/swing_diagnostics.py": "93aa60f3203f899cc36c78c429db91d438b89595f79f44b6a1914a1f279d5a10",
+    "scripts/swing_view.py": "a323f8bc40db9f2821c3ae0e0528d1cd7b454bc2e9dbf27313440ecbe71fc6a5",
+    "tests/test_events.py": "f35c30459a911fdddba91cc4a6e9671fcbbcb81706b331f1504df6d3798af5c4",
+    "tests/test_features.py": "76b1208f5c455db6fc2374c00ca17db530fc9b32db553e5d7d53fe9abb216182",
+    "tests/test_portfolio.py": "8490aff24907fa680f2dd89dbd3a1e0e9472a099aa8b878a1746f8b11d9cab82",
+    "tests/test_swing.py": "601b9949ce84a2623d19f0dc22fd8407bfb528ee27194c8297107c76d7800a8e",
+    "tests/test_swing_book.py": "de946b915b0b474623851bbaa6eec9d61e3059c69461b4b6b34402e51187b852"
+  },
+  "source_executable": [],
+  "output_sha256": {
+    "annual.csv": "a03ef54d28113da1e0a420baaf2e60408217914999fc309c9d7f238271403540",
+    "cards.csv": "7b6a32440a6ded0d1f3420ab2f97984a669406090e5d06f2ffec51cfbc7a402a",
+    "decisions.csv": "ccfff0a076848a82fc1654901dd0421253b22ed5228dc7750ae115e9a3599510",
+    "delayed.csv": "0e0905f6b0ec4d5079125d6809cf4b9d8981acba59ae5aa5dbff1894bc12b3de",
+    "events.csv": "839664a54c6714b9fc9606766440bcb42b24053a362149bbcf5340f807140421",
+    "groups.csv": "1d37467c407b93f442bf8ed4e9b5b1aa2b2a8cc564075f827de5217719efbbb4",
+    "ledger.csv": "f9fdd1a51d0eb9adc4312efd57710e86e9ee78cb745f677e44be467c248b15e1",
+    "meta.json": "c94265d5df22501259b8d1abb9c4d59d04de521c18331251945558af3d6e95af",
+    "orders.csv": "f65ac267460ddd19f94743fef9657f95bed577d5403ba02fec1d5fa8ac555c61",
+    "peers.csv": "deb126a5cfc8b7dc8b4c82468cb0df1ba974ad823a5298a513870afcd3c17d44",
+    "report.html": "d0b2e20ba96069df34ca002c91ad068864fe715cb57da086481ada141cb5768c",
+    "report.json": "f5199f5436bddc92d10baf0cab3d4a0c553ebea057a39a5533788d4b81dbe850",
+    "report.md": "25d185abb6608d5e29957cf98de5384f8dc7169b63e72d3f7e92c942db9adf66",
+    "rules.md": "28b99536b10c07c22340c1425a2fba035a5999fa5174811dfa6f39ba67a06b11",
+    "swing_accounts.csv": "f23462f978497eeb564610e252520a53ab212013b469e7f91afb373a758a1fa8",
+    "swing_common_exit.csv": "d760a7f24f0c548c182394eba15329b51d7c8b4fc2e1ea63e79b25c97dadd705",
+    "swing_early_heat.csv": "b9c644bc0084ea51a5640089d17b50ee9502c219beae571915de7259b208dc90",
+    "swing_events.csv": "b843b3a4b2791f8a88b14e8945cbccfb7b34cdac2056792321aa396f678ca97a",
+    "swing_groups.csv": "8b865eeb0224e381e291689ceda50f7b94b3a6a20d347d19e0b079dfbfd2dc65",
+    "swing_industry_by_year.csv": "4d1f20f4ce5073f15978ac250c15573ddfaf70089ce4170c64801eb601804b53",
+    "swing_ledger.csv": "a95b7d9cf9a811558adf060db03482524603637de0569dcb7eebaef27587fea2",
+    "swing_missed.csv": "0e6ccda1353b24231aa008f966e76ce429409e1037fe92b6deb71c0b05236853",
+    "swing_orders.csv": "8e234b5c851b9ea78ee6c73c5d936d1116729b9b162591998d3ebf384a45586d",
+    "swing_pairs.csv": "aa2a6c1c001c2ce0f965043abd7d4d73c8bdc2496884635031ebf472482ee965",
+    "swing_rules.md": "b8585d02b7abe0cc836d3db21171d095690bc5cdcc110b7fd27543627cc003e8",
+    "watch.csv": "9d712680e36ba04b8c692a2d6bc6d67bcfa507dace30dca41c8b275317b2a5a6"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "matched": true,
+  "input_sha256": "ce5879a6e2e323426a405037c3c2d22f6f3bb64963af7b9d44a558d54c813604",
+  "as_of": "20261229",
+  "policy": "fixed10",
+  "first_listing": "20250101",
+  "events": 146,
+  "snapshots": 43,
+  "unknown": 5,
+  "cold": 120,
+  "hot": 21,
+  "hot20_by_listing_year": {
+    "2025": {
+      "n": 9,
+      "wins": 2,
+      "mean": -0.02488363723065
+    },
+    "2026": {
+      "n": 11,
+      "wins": 9,
+      "mean": 0.2993793207203788
+    },
+    "all": {
+      "n": 20,
+      "wins": 11,
+      "mean": 0.15346098964241583
+    }
+  },
+  "mismatches": {},
+  "examples": []
+}

@@ -31,7 +31,7 @@ quantSkills:
   tags: [a-shares, ipo, inquiry, turnover, risk, pandadata]
   requires: []
   platforms: [cursor, claude-code, codex, hermes, openclaw]
-  status: draft
+  status: active
   validation_level: runnable
   maintainer_type: community
   summary_zh: "查沪深新股首日询价风险与次新股均线、U 形、机构买榜和热门方向，核对同票择时和账户回撤。"
@@ -58,7 +58,7 @@ quantSkills:
 
 # 新股网下询价热度与次新股交易避坑助手
 
-QuantSkills 社区研究草稿 · TS2026120716E633。上游仓库信息为拟用标识，尚未获平台认证。仅作研究，不构成投资建议。
+QuantSkills 社区研究项目 · TS2026120716E633。尚未获平台认证。仅作研究，不构成投资建议。
 
 数据来源为国内 PandaData 的 IPO 名册、询价、配售、首日表现、交易日历、原价和前复权日线、龙虎榜、历史行业和概念成分。交易假设为确认次日开盘模拟买入，确认后第 20 个交易日收盘起卖出，买卖各计 10 bp。主要限制包括公告缺数、数据修订、固定分组随年份失去区分度，以及日线无法还原排队和真实滑点。
 
@@ -88,3 +88,8 @@ python3 scripts/run.py --mode verify --as-of 2026-12-29 --cache ipo_cache --out 
 2. 逐股报热度、分歧度、管理人数、网下认购倍数、首日换手、首收相对发行和开盘的表现及触发原因。C 坚决回避追入、B 仅观察、A 可跟踪但只做模拟、X 不评级。不要把热度解释为概率，或把收盘未破发理解成追入不亏。读[检查单](references/rules.md)核对条件。
 3. 引用卡片在上市当晚已经到期的同档和同特征格样本数、净均值、胜率。说明含校准期描述样本，小样本单独提示。不得把本股后续表现写进当晚信号。历史日期只作回放。报告打开 report.html，明细以 CSV 为准。
 4. 验证模式分别报 5、20、60 个交易日结果和到期缺失。着重说明 [冻结标准](references/freeze.md) 下 20 日净差、区间和是否通过，比较三本账户的平均仓位、总收益、回撤与错过盈利。A 档未获有效性支持时须明确说明。另列[事后诊断](references/diagnostics.md)，不得用它重选阈值。边界见[数据说明](references/source_boundary.md)。禁止连接券商或下单。
+
+
+## 补充复盘
+
+用户问“第十天行业已经热，要不要再等形态”时，在 verify 结果目录外调用附带的 python3 -B platform_evidence/recheck_timing.py 并将该结果目录作为唯一参数传入。先给行业热总数、已到期数、同票可比数，再报分年、剔除前三笔及由盈转亏的数量。观察的是先有行业热、后续形态也可成交的子集，属事后诊断，禁止当成当天可以预先筛出的股票。方法与证据见 [EVIDENCE_INDEX.md](EVIDENCE_INDEX.md)。
